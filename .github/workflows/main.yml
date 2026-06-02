@@ -27,7 +27,7 @@ jobs:
           npm run build
 
       - name: Login to ACR
-        uses: azure/docker-login@v1
+        uses: azure/docker-login@v2
         with:
           login-server: digivisio2030.azurecr.io
           username: ${{ secrets.ACR_USERNAME }}
